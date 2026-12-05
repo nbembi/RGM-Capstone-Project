@@ -1,0 +1,12 @@
+{
+  "n_stores_recent": 84,
+  "n_stores_window_median": 82,
+  "window_first_week": 1,
+  "window_last_week": 399,
+  "modelled_first_week": 1,
+  "modelled_last_week": 256,
+  "modelled_last_date": "1994-08-04",
+  "week1_start": "1989-09-14",
+  "gap_policy": "longest_run",
+  "n_skus": 12
+}

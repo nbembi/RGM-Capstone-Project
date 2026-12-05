@@ -1,0 +1,85 @@
+upc,flag,detail,severity
+1200000017,DATA_GAPS,1.0% interpolated + 35.8% missing/outside series,WARN
+1200000230,DATA_GAPS,1.0% interpolated + 35.8% missing/outside series,WARN
+4900000639,DATA_GAPS,1.3% interpolated + 35.8% missing/outside series,WARN
+1200000013,DATA_GAPS,1.0% interpolated + 35.8% missing/outside series,WARN
+4900000663,DATA_GAPS,1.3% interpolated + 35.8% missing/outside series,WARN
+7800000034,DATA_GAPS,1.3% interpolated + 35.8% missing/outside series,WARN
+4900000634,DATA_GAPS,1.3% interpolated + 35.8% missing/outside series,WARN
+4900001278,DATA_GAPS,1.3% interpolated + 35.8% missing/outside series,WARN
+1200000231,DATA_GAPS,1.0% interpolated + 35.8% missing/outside series,WARN
+7800000038,DATA_GAPS,1.3% interpolated + 35.8% missing/outside series,WARN
+1200000050,DATA_GAPS,1.0% interpolated + 35.8% missing/outside series,WARN
+1200000053,DATA_GAPS,1.0% interpolated + 35.8% missing/outside series,WARN
+1200000013,DATA_SALE_CODE_UNRELIABLE,30% of price-cut weeks carry no SALE code,WARN
+7800000038,DATA_SALE_CODE_UNRELIABLE,33% of price-cut weeks carry no SALE code,WARN
+1200000013,DATA_MARGIN_TRUNCATED_IN_PROMOS,only 73% of promo-week revenue has a usable margin vs 96% in other weeks: derived cost is distorted in promo weeks,WARN
+1200000017,DATA_MARGIN_TRUNCATED_IN_PROMOS,only 49% of promo-week revenue has a usable margin vs 79% in other weeks: derived cost is distorted in promo weeks,WARN
+1200000050,DATA_MARGIN_TRUNCATED_IN_PROMOS,only 73% of promo-week revenue has a usable margin vs 95% in other weeks: derived cost is distorted in promo weeks,WARN
+1200000053,DATA_MARGIN_TRUNCATED_IN_PROMOS,only 48% of promo-week revenue has a usable margin vs 80% in other weeks: derived cost is distorted in promo weeks,WARN
+1200000230,DATA_MARGIN_TRUNCATED_IN_PROMOS,only 67% of promo-week revenue has a usable margin vs 99% in other weeks: derived cost is distorted in promo weeks,WARN
+1200000231,DATA_MARGIN_TRUNCATED_IN_PROMOS,only 67% of promo-week revenue has a usable margin vs 99% in other weeks: derived cost is distorted in promo weeks,WARN
+4900000634,DATA_MARGIN_TRUNCATED_IN_PROMOS,only 71% of promo-week revenue has a usable margin vs 95% in other weeks: derived cost is distorted in promo weeks,WARN
+4900000639,DATA_MARGIN_TRUNCATED_IN_PROMOS,only 76% of promo-week revenue has a usable margin vs 99% in other weeks: derived cost is distorted in promo weeks,WARN
+4900000663,DATA_MARGIN_TRUNCATED_IN_PROMOS,only 76% of promo-week revenue has a usable margin vs 98% in other weeks: derived cost is distorted in promo weeks,WARN
+4900001278,DATA_MARGIN_TRUNCATED_IN_PROMOS,only 51% of promo-week revenue has a usable margin vs 69% in other weeks: derived cost is distorted in promo weeks,WARN
+7800000034,DATA_MARGIN_TRUNCATED_IN_PROMOS,only 82% of promo-week revenue has a usable margin vs 100% in other weeks: derived cost is distorted in promo weeks,WARN
+7800000038,DATA_MARGIN_TRUNCATED_IN_PROMOS,only 76% of promo-week revenue has a usable margin vs 94% in other weeks: derived cost is distorted in promo weeks,WARN
+1200000013,INFO_WEATHER_WEAK,temperature anomaly explains almost none of the deseasonalised sales,INFO
+1200000017,INFO_WEATHER_WEAK,temperature anomaly explains almost none of the deseasonalised sales,INFO
+1200000050,INFO_WEATHER_WEAK,temperature anomaly explains almost none of the deseasonalised sales,INFO
+1200000053,INFO_WEATHER_WEAK,temperature anomaly explains almost none of the deseasonalised sales,INFO
+1200000230,INFO_WEATHER_WEAK,temperature anomaly explains almost none of the deseasonalised sales,INFO
+1200000231,INFO_WEATHER_WEAK,temperature anomaly explains almost none of the deseasonalised sales,INFO
+4900000634,INFO_WEATHER_WEAK,temperature anomaly explains almost none of the deseasonalised sales,INFO
+4900000639,INFO_WEATHER_WEAK,temperature anomaly explains almost none of the deseasonalised sales,INFO
+4900000663,INFO_WEATHER_WEAK,temperature anomaly explains almost none of the deseasonalised sales,INFO
+4900001278,INFO_WEATHER_WEAK,temperature anomaly explains almost none of the deseasonalised sales,INFO
+1200000013,INFO_BANDS_THIN,fewer than 5 events in at least one of shallow/medium/deep: use a scalar promo variable,INFO
+4900000634,INFO_BANDS_THIN,fewer than 5 events in at least one of shallow/medium/deep: use a scalar promo variable,INFO
+7800000038,INFO_BANDS_THIN,fewer than 5 events in at least one of shallow/medium/deep: use a scalar promo variable,INFO
+1200000013,COL_PROMO_SYNC,promo calendar correlates 0.98 with PEPSI-DIET CANS 6/12OZ,WARN
+1200000017,COL_PROMO_SYNC,promo calendar correlates 0.99 with PEPSI DIET CANS 24/12O,WARN
+1200000050,COL_PROMO_SYNC,promo calendar correlates 0.98 with PEPSI-COLA CANS 6/12OZ,WARN
+1200000053,COL_PROMO_SYNC,promo calendar correlates 0.99 with PEPSI COLA CANS 24/12O,WARN
+1200000230,COL_PROMO_SYNC,promo calendar correlates 0.98 with PEPSI DIET N/R 2 LT,WARN
+1200000231,COL_PROMO_SYNC,promo calendar correlates 0.98 with PEPSI COLA N/R 2 LT,WARN
+4900000634,COL_PROMO_SYNC,promo calendar correlates 0.73 with PEPSI-DIET CANS 6/12OZ,WARN
+4900000639,COL_PROMO_SYNC,promo calendar correlates 0.98 with DIET COKE 2 LT,WARN
+4900000663,COL_PROMO_SYNC,promo calendar correlates 0.98 with COCA-COLA CLASSIC 2 LT,WARN
+4900001278,COL_PROMO_SYNC,promo calendar correlates 0.71 with PEPSI COLA CANS 24/12O,WARN
+1200000013,INFO_CROSS_NOT_DETECTABLE,no clear sales dip when other SKUs are on deep promo: a cross-price term will be hard to estimate,INFO
+1200000017,INFO_CROSS_NOT_DETECTABLE,no clear sales dip when other SKUs are on deep promo: a cross-price term will be hard to estimate,INFO
+1200000050,INFO_CROSS_NOT_DETECTABLE,no clear sales dip when other SKUs are on deep promo: a cross-price term will be hard to estimate,INFO
+1200000053,INFO_CROSS_NOT_DETECTABLE,no clear sales dip when other SKUs are on deep promo: a cross-price term will be hard to estimate,INFO
+1200000230,INFO_CROSS_NOT_DETECTABLE,no clear sales dip when other SKUs are on deep promo: a cross-price term will be hard to estimate,INFO
+1200000231,INFO_CROSS_NOT_DETECTABLE,no clear sales dip when other SKUs are on deep promo: a cross-price term will be hard to estimate,INFO
+4900000634,INFO_CROSS_NOT_DETECTABLE,no clear sales dip when other SKUs are on deep promo: a cross-price term will be hard to estimate,INFO
+4900000639,INFO_CROSS_NOT_DETECTABLE,no clear sales dip when other SKUs are on deep promo: a cross-price term will be hard to estimate,INFO
+4900000663,INFO_CROSS_NOT_DETECTABLE,no clear sales dip when other SKUs are on deep promo: a cross-price term will be hard to estimate,INFO
+4900001278,INFO_CROSS_NOT_DETECTABLE,no clear sales dip when other SKUs are on deep promo: a cross-price term will be hard to estimate,INFO
+7800000034,INFO_CROSS_NOT_DETECTABLE,no clear sales dip when other SKUs are on deep promo: a cross-price term will be hard to estimate,INFO
+7800000038,INFO_CROSS_NOT_DETECTABLE,no clear sales dip when other SKUs are on deep promo: a cross-price term will be hard to estimate,INFO
+1200000013,IV_COST_MIRRORS_PRICE,weekly cost changes correlate 0.89 with price changes: the derived cost just follows price,WARN
+1200000013,IV_COST_PROMO_LINKED,"promos occur in 90% of cost-drop weeks vs 30% overall (if DATA_MARGIN_TRUNCATED_IN_PROMOS is also raised, the derived cost itself is distorted in promo weeks)",WARN
+1200000017,IV_COST_PROMO_LINKED,"promos occur in 88% of cost-drop weeks vs 33% overall (if DATA_MARGIN_TRUNCATED_IN_PROMOS is also raised, the derived cost itself is distorted in promo weeks)",WARN
+1200000050,IV_COST_MIRRORS_PRICE,weekly cost changes correlate 0.89 with price changes: the derived cost just follows price,WARN
+1200000050,IV_COST_PROMO_LINKED,"promos occur in 87% of cost-drop weeks vs 30% overall (if DATA_MARGIN_TRUNCATED_IN_PROMOS is also raised, the derived cost itself is distorted in promo weeks)",WARN
+1200000053,IV_COST_MIRRORS_PRICE,weekly cost changes correlate 0.83 with price changes: the derived cost just follows price,WARN
+1200000053,IV_COST_PROMO_LINKED,"promos occur in 81% of cost-drop weeks vs 33% overall (if DATA_MARGIN_TRUNCATED_IN_PROMOS is also raised, the derived cost itself is distorted in promo weeks)",WARN
+1200000230,IV_COST_MIRRORS_PRICE,weekly cost changes correlate 0.89 with price changes: the derived cost just follows price,WARN
+1200000230,IV_COST_PROMO_LINKED,"promos occur in 92% of cost-drop weeks vs 46% overall (if DATA_MARGIN_TRUNCATED_IN_PROMOS is also raised, the derived cost itself is distorted in promo weeks)",WARN
+1200000231,IV_COST_MIRRORS_PRICE,weekly cost changes correlate 0.89 with price changes: the derived cost just follows price,WARN
+1200000231,IV_COST_PROMO_LINKED,"promos occur in 92% of cost-drop weeks vs 46% overall (if DATA_MARGIN_TRUNCATED_IN_PROMOS is also raised, the derived cost itself is distorted in promo weeks)",WARN
+4900000634,IV_COST_MIRRORS_PRICE,weekly cost changes correlate 0.84 with price changes: the derived cost just follows price,WARN
+4900000634,IV_COST_PROMO_LINKED,"promos occur in 87% of cost-drop weeks vs 30% overall (if DATA_MARGIN_TRUNCATED_IN_PROMOS is also raised, the derived cost itself is distorted in promo weeks)",WARN
+4900000639,IV_COST_MIRRORS_PRICE,weekly cost changes correlate 0.83 with price changes: the derived cost just follows price,WARN
+4900000639,IV_COST_PROMO_LINKED,"promos occur in 91% of cost-drop weeks vs 43% overall (if DATA_MARGIN_TRUNCATED_IN_PROMOS is also raised, the derived cost itself is distorted in promo weeks)",WARN
+4900000663,IV_COST_MIRRORS_PRICE,weekly cost changes correlate 0.83 with price changes: the derived cost just follows price,WARN
+4900000663,IV_COST_PROMO_LINKED,"promos occur in 90% of cost-drop weeks vs 43% overall (if DATA_MARGIN_TRUNCATED_IN_PROMOS is also raised, the derived cost itself is distorted in promo weeks)",WARN
+4900001278,IV_COST_MIRRORS_PRICE,weekly cost changes correlate 0.83 with price changes: the derived cost just follows price,WARN
+4900001278,IV_COST_PROMO_LINKED,"promos occur in 85% of cost-drop weeks vs 30% overall (if DATA_MARGIN_TRUNCATED_IN_PROMOS is also raised, the derived cost itself is distorted in promo weeks)",WARN
+7800000034,IV_COST_MIRRORS_PRICE,weekly cost changes correlate 0.86 with price changes: the derived cost just follows price,WARN
+7800000034,IV_COST_PROMO_LINKED,"promos occur in 96% of cost-drop weeks vs 48% overall (if DATA_MARGIN_TRUNCATED_IN_PROMOS is also raised, the derived cost itself is distorted in promo weeks)",WARN
+7800000038,IV_COST_MIRRORS_PRICE,weekly cost changes correlate 0.85 with price changes: the derived cost just follows price,WARN
+7800000038,IV_COST_PROMO_LINKED,"promos occur in 95% of cost-drop weeks vs 30% overall (if DATA_MARGIN_TRUNCATED_IN_PROMOS is also raised, the derived cost itself is distorted in promo weeks)",WARN

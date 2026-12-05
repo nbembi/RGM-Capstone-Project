@@ -1,0 +1,47 @@
+{
+  "n_skus": 12,
+  "verdicts": {
+    "CAUTION": 12
+  },
+  "longest_hole_weeks": [
+    257,
+    261
+  ],
+  "median_recommended_harmonics": 0.0,
+  "pooled_post_promo_dip_pct": 3.608544948652459,
+  "recommend_lagged_promo": false,
+  "holidays_with_weak_evidence": [
+    "memorial",
+    "labor",
+    "thanksgiving",
+    "christmas",
+    "newyear"
+  ],
+  "skus_without_permanent_price_steps": 0,
+  "median_share_price_variance_permanent": 0.08558214371331996,
+  "skus_depth_bands_feasible": 9,
+  "skus_weak_instrument": 0,
+  "median_share_discount_weeks_without_sale_code": 0.18040650406504066,
+  "median_within_week_price_share": 0.08281782836245885,
+  "median_store_week_specific_share": 0.0718516714406856,
+  "skus_margin_truncated_in_promos": 12,
+  "median_multi_buy_share_pct": 0.6210472891036378,
+  "thresholds": {
+    "min_eff_weeks_hard": 78,
+    "min_eff_weeks": 104,
+    "min_obs_per_param": 8,
+    "min_price_cov": 0.02,
+    "promo_depth": 0.05,
+    "min_promo_events": 8,
+    "min_events_per_tier": 5,
+    "vif_max": 10,
+    "cond_max": 30,
+    "iv_F_min": 10,
+    "cost_mirror_corr": 0.8,
+    "outlier_z": 3.5,
+    "outlier_share": 0.03,
+    "level_shift": 0.15,
+    "sync_phi": 0.6,
+    "sale_code_miss": 0.3
+  }
+}

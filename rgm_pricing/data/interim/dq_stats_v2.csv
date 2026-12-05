@@ -1,0 +1,2 @@
+rows_raw,dropped_not_ok,dropped_no_price_and_no_sales,dropped_sales_but_no_valid_price,dropped_negative_units,kept_zero_sales_rows,rows_kept,dropped_other
+17730501,253568,6735190,0,0,0,10741743,0
